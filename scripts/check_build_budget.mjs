@@ -106,13 +106,18 @@ const dist = join(root, 'dist');
 // V4 P2 tourism links + planning terms (2026-10-27): JS 3,534,000 -> 3,540,000, build 22,884,000 ->
 // 22,892,000 (measured 3,535,521 / 22,884,185 on top of the Reports V2 limits; +~7KB: destination link
 // model, chain list in the tourism cards, planning terms/boundary cards, strings).
+// Dependabot production + development groups (#247, #254, 2026-11-29: maplibre-gl 6.15.0->6.17.0,
+// three 0.186->0.187, zustand 5.0->5.1, d3-geo 3.1.2, vite 8.3.5->8.3.8): no code of ours changed, the
+// shipped libraries grew. Measured with the production group 3,556,608 JS / 976,208 gzip / 23,233,137
+// build bytes (CI); the vite bump alone adds ~1KB JS. Limits raised to JS 3,564,000, gzip 979,000,
+// build 23,242,000.
 const limits = {
-  totalJavaScriptBytes: 3_540_000,
-  totalJavaScriptGzipBytes: 976_000,
+  totalJavaScriptBytes: 3_564_000,
+  totalJavaScriptGzipBytes: 979_000,
   largestJavaScriptGzipBytes: 300_000,
   totalTextureBytes: 3_000_000,
   largestAssetBytes: 14_000_000,
-  totalBuildBytes: 23_225_000,
+  totalBuildBytes: 23_242_000,
 };
 
 async function filesAt(directory) {
