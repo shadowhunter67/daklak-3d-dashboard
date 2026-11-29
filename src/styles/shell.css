@@ -448,9 +448,13 @@
   }
 }
 @media (max-width: 480px) {
-  /* Đang gõ thì ô tìm kiếm chiếm cả hàng; cụm nút trở lại khi rời ô. */
-  .dashboard-header:has(.global-search:focus-within) .topbar-actions {
-    display: none;
+  /* Đang gõ thì ô tìm kiếm phủ cả hàng. Không ẩn cụm nút: phím Tab vẫn phải đi tới chúng. */
+  .dashboard-header:has(.mode-tabs) .global-search:focus-within {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    left: 62px;
+    z-index: 2;
   }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -242,6 +242,11 @@ test.describe('3D topbar on phones — actions are never covered by the data-mod
       await input.focus();
       expect((await input.boundingBox())!.width).toBeGreaterThan(150);
       await expectNoHorizontalOverflow(page);
+
+      // Tab rời ô tìm kiếm vẫn tới được cụm nút (không bị ẩn khi đang gõ).
+      // (3 nút chế độ đứng trước cụm nút trong thứ tự Tab.)
+      for (let i = 0; i < 4; i += 1) await page.keyboard.press('Tab');
+      await expect(header.locator('.topbar-actions button:focus')).toBeVisible();
     });
   }
 });
