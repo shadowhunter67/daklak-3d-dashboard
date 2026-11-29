@@ -425,10 +425,32 @@
   .map-stage {
     inset: var(--app-header-height) 0 0;
   }
+  /* Ô tìm kiếm co lại để cụm nút luôn ở hàng đầu (basis 96px làm hàng tràn ở <= 390px). */
+  .dashboard-header:has(.mode-tabs) .global-search {
+    flex-basis: 0;
+    min-width: 0;
+  }
   .dashboard-header .mode-tabs {
+    /* global.css cũ ghim tab bằng position: absolute, che mất nội dung header. */
+    position: static;
     order: 5;
     flex: 1 1 100%;
     justify-content: space-between;
+  }
+}
+@media (max-width: 400px) {
+  .dashboard-header,
+  .dashboard-header .topbar-actions {
+    column-gap: 6px;
+  }
+  .dashboard-header .global-search__field svg {
+    flex: none;
+  }
+}
+@media (max-width: 480px) {
+  /* Đang gõ thì ô tìm kiếm chiếm cả hàng; cụm nút trở lại khi rời ô. */
+  .dashboard-header:has(.global-search:focus-within) .topbar-actions {
+    display: none;
   }
 }
 @media (prefers-reduced-motion: reduce) {

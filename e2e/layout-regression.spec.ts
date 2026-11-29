@@ -208,3 +208,40 @@ test.describe('Executive Overview — the capped content column stays on one lef
     });
   }
 });
+
+// Ở 390px cụm nút từng xuống dòng và bị hàng tab chế độ (position: absolute cũ) che mất.
+test.describe('3D topbar on phones — actions are never covered by the data-mode tabs', () => {
+  for (const width of [320, 360, 390, 412]) {
+    test(`at ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 844 });
+      await page.goto('./?view=3d&mode=overview');
+      const header = page.locator('header.dashboard-header');
+      const tabs = header.locator('.mode-tabs');
+      await expect(tabs).toBeVisible();
+
+      const buttons = header.locator('.topbar-menu-button, .topbar-actions button:visible');
+      const entries = await Promise.all(
+        Array.from({ length: await buttons.count() }, async (_, i) => ({
+          label: (await buttons.nth(i).getAttribute('aria-label')) ?? `button-${i}`,
+          locator: buttons.nth(i),
+        })),
+      );
+      await expectNoOverlap([
+        ...entries,
+        { label: 'search', locator: header.locator('.global-search') },
+        { label: 'mode-tabs', locator: tabs },
+      ]);
+
+      const headerBox = (await header.boundingBox())!;
+      const tabsBox = (await tabs.boundingBox())!;
+      expect(tabsBox.y + tabsBox.height).toBeLessThanOrEqual(headerBox.y + headerBox.height);
+      await expectNoHorizontalOverflow(page);
+
+      // Ô tìm kiếm đủ rộng để gõ khi được chọn.
+      const input = header.locator('.global-search input');
+      await input.focus();
+      expect((await input.boundingBox())!.width).toBeGreaterThan(150);
+      await expectNoHorizontalOverflow(page);
+    });
+  }
+});
