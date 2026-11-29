@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "generatedAt": "2026-11-25T15:46:31.861Z",
+  "generatedAt": "2026-11-29T12:16:54.463Z",
   "limits": {
     "totalJavaScriptBytes": 3540000,
     "totalJavaScriptGzipBytes": 976000,
@@ -10,21 +10,21 @@
     "totalBuildBytes": 23225000
   },
   "actual": {
-    "totalJavaScriptBytes": 3538909,
-    "totalJavaScriptGzipBytes": 973542,
+    "totalJavaScriptBytes": 3539378,
+    "totalJavaScriptGzipBytes": 973717,
     "largestJavaScriptGzipBytes": 293360,
     "totalTextureBytes": 2813884,
     "largestAssetBytes": 10602429,
-    "totalBuildBytes": 20394654
+    "totalBuildBytes": 20395123
   },
   "assets": [
     {
-      "file": "assets/AboutPanel-CfUGPSRj.js",
+      "file": "assets/AboutPanel-CII-qRy9.js",
       "bytes": 2415,
-      "gzipBytes": 1024
+      "gzipBytes": 1023
     },
     {
-      "file": "assets/AdministrativeMap-V2b3oyLD.js",
+      "file": "assets/AdministrativeMap-C2msSiCw.js",
       "bytes": 21964,
       "gzipBytes": 8073
     },
@@ -96,54 +96,54 @@
       "bytes": 719308
     },
     {
-      "file": "assets/DataProvenancePanel-HHbFqNce.js",
+      "file": "assets/DataProvenancePanel-DUNvOsZq.js",
       "bytes": 10535,
-      "gzipBytes": 3424
+      "gzipBytes": 3420
     },
     {
-      "file": "assets/DataReadinessView-Dh5CFVvq.js",
+      "file": "assets/DataReadinessView-kr4Xgjnq.js",
       "bytes": 18039,
-      "gzipBytes": 4700
+      "gzipBytes": 4699
     },
     {
-      "file": "assets/datasets-H95Ky26F.js",
+      "file": "assets/datasets-DisIbr_o.js",
       "bytes": 31898,
-      "gzipBytes": 9048
+      "gzipBytes": 9047
     },
     {
-      "file": "assets/DataSourcesPanel-BBjvpuQ_.js",
+      "file": "assets/DataSourcesPanel-D_hDPB60.js",
       "bytes": 3848,
-      "gzipBytes": 1475
+      "gzipBytes": 1474
     },
     {
-      "file": "assets/DestinationDioramaView-umabydV4.js",
+      "file": "assets/DestinationDioramaView-CiIcb4kO.js",
       "bytes": 9429,
-      "gzipBytes": 3241
+      "gzipBytes": 3238
     },
     {
-      "file": "assets/destinationMedia-C8M34fln.js",
+      "file": "assets/destinationMedia-BbIGiQ0N.js",
       "bytes": 2457,
-      "gzipBytes": 797
+      "gzipBytes": 796
     },
     {
-      "file": "assets/DetailMapViewport-ShHIGXIw.js",
+      "file": "assets/DetailMapViewport-COavbu-K.js",
       "bytes": 71812,
       "gzipBytes": 21141
     },
     {
-      "file": "assets/dioramaCoverLayer-DTSN24WS.js",
+      "file": "assets/dioramaCoverLayer-BE8_df-i.js",
       "bytes": 23681,
-      "gzipBytes": 9160
+      "gzipBytes": 9159
     },
     {
-      "file": "assets/dioramaProps-DML7ZP8y.js",
+      "file": "assets/dioramaProps-CIoRNq3W.js",
       "bytes": 10602,
-      "gzipBytes": 3502
+      "gzipBytes": 3499
     },
     {
-      "file": "assets/en-BPvPYw3D.js",
-      "bytes": 69087,
-      "gzipBytes": 18266
+      "file": "assets/en-B_KxfEcq.js",
+      "bytes": 69199,
+      "gzipBytes": 18292
     },
     {
       "file": "assets/esm-CpNd5vRp.js",
@@ -151,7 +151,7 @@
       "gzipBytes": 7397
     },
     {
-      "file": "assets/giaLong-Ci348tpP.js",
+      "file": "assets/giaLong-BknP00Er.js",
       "bytes": 5011,
       "gzipBytes": 2512
     },
@@ -161,16 +161,16 @@
       "gzipBytes": 269
     },
     {
-      "file": "assets/index-BPbz6OPD.js",
-      "bytes": 978137,
-      "gzipBytes": 265473
+      "file": "assets/index-Dce63QCJ.js",
+      "bytes": 978494,
+      "gzipBytes": 265633
     },
     {
       "file": "assets/index-MPmwaVC8.css",
       "bytes": 156637
     },
     {
-      "file": "assets/InvestmentCatalogView-BPZVKYwz.js",
+      "file": "assets/InvestmentCatalogView-DYvOqbPu.js",
       "bytes": 8513,
       "gzipBytes": 2648
     },
@@ -204,12 +204,12 @@
       "gzipBytes": 3383
     },
     {
-      "file": "assets/KrongKmarScene-CAPtYGxJ.js",
+      "file": "assets/KrongKmarScene-BEUTU0Qs.js",
       "bytes": 2451,
-      "gzipBytes": 1188
+      "gzipBytes": 1191
     },
     {
-      "file": "assets/landmarks-DY86sxn2.js",
+      "file": "assets/landmarks-Bzncxg8r.js",
       "bytes": 12934,
       "gzipBytes": 5656
     },
@@ -231,14 +231,14 @@
       "gzipBytes": 293360
     },
     {
-      "file": "assets/OrbitControls-D2UIBeUV.js",
+      "file": "assets/OrbitControls-BdZ1-oDP.js",
       "bytes": 192337,
-      "gzipBytes": 59799
+      "gzipBytes": 59800
     },
     {
-      "file": "assets/PanoramaViewer-DtfLLdGU.js",
+      "file": "assets/PanoramaViewer-BIs0gokY.js",
       "bytes": 1525,
-      "gzipBytes": 822
+      "gzipBytes": 821
     },
     {
       "file": "assets/planningCitations-CKF8oeXn.js",
@@ -246,9 +246,9 @@
       "gzipBytes": 2165
     },
     {
-      "file": "assets/PlanningHubView-BXfvI2Ei.js",
+      "file": "assets/PlanningHubView-B78r4kcG.js",
       "bytes": 6040,
-      "gzipBytes": 1914
+      "gzipBytes": 1915
     },
     {
       "file": "assets/planningModel-0IUoT6Hu.js",
@@ -261,22 +261,22 @@
       "gzipBytes": 534
     },
     {
-      "file": "assets/ProjectDetailView-UnG37lku.js",
+      "file": "assets/ProjectDetailView-AHZ-obUs.js",
       "bytes": 24648,
-      "gzipBytes": 6105
+      "gzipBytes": 6099
     },
     {
-      "file": "assets/ProjectPortfolioView-ee0onTEy.js",
+      "file": "assets/ProjectPortfolioView-U8p1yOqI.js",
       "bytes": 15143,
       "gzipBytes": 4216
     },
     {
-      "file": "assets/ReportsView-7Y7-n-FY.js",
+      "file": "assets/ReportsView-0UycGX-P.js",
       "bytes": 14244,
-      "gzipBytes": 4017
+      "gzipBytes": 4019
     },
     {
-      "file": "assets/roadLabels3D-ElFdjcV6.js",
+      "file": "assets/roadLabels3D-DXNhXAnt.js",
       "bytes": 10818,
       "gzipBytes": 4534
     },
@@ -293,12 +293,12 @@
       "bytes": 4204
     },
     {
-      "file": "assets/StatPanel-D6_lD0pw.js",
+      "file": "assets/StatPanel-C5sSgmN9.js",
       "bytes": 4384,
       "gzipBytes": 1421
     },
     {
-      "file": "assets/structures-DDrFwx9k.js",
+      "file": "assets/structures-BEmbYJXo.js",
       "bytes": 14592,
       "gzipBytes": 4508
     },
@@ -308,17 +308,17 @@
       "gzipBytes": 190775
     },
     {
-      "file": "assets/TourismHubView-BDmrmPpl.js",
+      "file": "assets/TourismHubView-CxgsfUgE.js",
       "bytes": 7379,
-      "gzipBytes": 2375
+      "gzipBytes": 2377
     },
     {
-      "file": "assets/UnitProfileView-Gk3R4UGg.js",
+      "file": "assets/UnitProfileView-gzR-ySjF.js",
       "bytes": 6037,
-      "gzipBytes": 2123
+      "gzipBytes": 2124
     },
     {
-      "file": "assets/useProjectPortfolio-CoYhto89.js",
+      "file": "assets/useProjectPortfolio-BVPNBLEZ.js",
       "bytes": 1994,
       "gzipBytes": 996
     },
@@ -328,19 +328,19 @@
       "gzipBytes": 235
     },
     {
-      "file": "assets/waterfalls-C3AFniJ4.js",
+      "file": "assets/waterfalls-wjkf0q_a.js",
       "bytes": 7265,
-      "gzipBytes": 2875
+      "gzipBytes": 2877
     },
     {
-      "file": "assets/waters-VUnC6DKF.js",
+      "file": "assets/waters-qfsIGyjj.js",
       "bytes": 6696,
-      "gzipBytes": 2589
+      "gzipBytes": 2590
     },
     {
-      "file": "assets/WorldExplorationView-D5yyqj4Q.js",
+      "file": "assets/WorldExplorationView-DsYi9UbF.js",
       "bytes": 36608,
-      "gzipBytes": 11804
+      "gzipBytes": 11803
     },
     {
       "file": "build-info.json",
