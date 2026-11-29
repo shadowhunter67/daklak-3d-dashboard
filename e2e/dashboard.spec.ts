@@ -404,7 +404,7 @@ test.describe('mobile dashboard composition', () => {
       content: '.map-canvas-shell canvas { visibility: hidden !important; }',
     });
     await page.waitForTimeout(500);
-    await expect(page).toHaveScreenshot('dashboard-mobile-overview.png', {
+    await expect.soft(page).toHaveScreenshot('dashboard-mobile-overview.png', {
       animations: 'disabled',
       maxDiffPixelRatio: 0.03,
     });
@@ -417,14 +417,14 @@ test.describe('mobile dashboard composition', () => {
       content: '.map-canvas-shell canvas { visibility: hidden !important; }',
     });
     await page.waitForTimeout(500);
-    await expect(page).toHaveScreenshot('dashboard-mobile-selection-peek.png', {
+    await expect.soft(page).toHaveScreenshot('dashboard-mobile-selection-peek.png', {
       animations: 'disabled',
       maxDiffPixelRatio: 0.03,
     });
     await page.getByRole('button', { name: 'Chi tiết đơn vị đã chọn' }).click();
     await expect(page.locator('#mobile-dashboard-sheet')).toHaveAttribute('data-state', 'expanded');
     await page.waitForTimeout(300);
-    await expect(page).toHaveScreenshot('dashboard-mobile-selection-expanded.png', {
+    await expect.soft(page).toHaveScreenshot('dashboard-mobile-selection-expanded.png', {
       animations: 'disabled',
       maxDiffPixelRatio: 0.03,
     });
@@ -437,14 +437,14 @@ test.describe('mobile dashboard composition', () => {
       content: '.map-canvas-shell canvas { visibility: hidden !important; }',
     });
     await page.waitForTimeout(500);
-    await expect(page).toHaveScreenshot('dashboard-mobile-heatmap.png', {
+    await expect.soft(page).toHaveScreenshot('dashboard-mobile-heatmap.png', {
       animations: 'disabled',
       maxDiffPixelRatio: 0.03,
     });
     await clickNav(page, 'Bản đồ');
     await openMapDirectory(page);
     await expect(page.getByRole('searchbox', { name: 'Tìm theo tên hoặc mã' })).toBeVisible();
-    await expect(page).toHaveScreenshot('dashboard-mobile-directory.png', {
+    await expect.soft(page).toHaveScreenshot('dashboard-mobile-directory.png', {
       animations: 'disabled',
       maxDiffPixelRatio: 0.03,
     });
@@ -452,13 +452,13 @@ test.describe('mobile dashboard composition', () => {
     await directoryRows.first().focus();
     for (let index = 0; index < 50; index += 1) await page.keyboard.press('ArrowDown');
     expect(await page.evaluate(() => window.scrollY)).toBe(0);
-    await expect(page).toHaveScreenshot('dashboard-mobile-directory-middle-focus.png', {
+    await expect.soft(page).toHaveScreenshot('dashboard-mobile-directory-middle-focus.png', {
       animations: 'disabled',
       maxDiffPixelRatio: 0.03,
     });
     await page.keyboard.press('End');
     expect(await page.evaluate(() => window.scrollY)).toBe(0);
-    await expect(page).toHaveScreenshot('dashboard-mobile-directory-last-focus.png', {
+    await expect.soft(page).toHaveScreenshot('dashboard-mobile-directory-last-focus.png', {
       animations: 'disabled',
       maxDiffPixelRatio: 0.03,
     });
@@ -472,7 +472,7 @@ test.describe('mobile dashboard composition', () => {
       content: '.map-canvas-shell canvas { visibility: hidden !important; }',
     });
     await page.waitForTimeout(500);
-    await expect(page).toHaveScreenshot('dashboard-mobile-overview-412.png', {
+    await expect.soft(page).toHaveScreenshot('dashboard-mobile-overview-412.png', {
       animations: 'disabled',
       maxDiffPixelRatio: 0.03,
     });
