@@ -425,10 +425,36 @@
   .map-stage {
     inset: var(--app-header-height) 0 0;
   }
+  /* Ô tìm kiếm co lại để cụm nút luôn ở hàng đầu (basis 96px làm hàng tràn ở <= 390px). */
+  .dashboard-header:has(.mode-tabs) .global-search {
+    flex-basis: 0;
+    min-width: 0;
+  }
   .dashboard-header .mode-tabs {
+    /* global.css cũ ghim tab bằng position: absolute, che mất nội dung header. */
+    position: static;
     order: 5;
     flex: 1 1 100%;
     justify-content: space-between;
+  }
+}
+@media (max-width: 400px) {
+  .dashboard-header,
+  .dashboard-header .topbar-actions {
+    column-gap: 6px;
+  }
+  .dashboard-header .global-search__field svg {
+    flex: none;
+  }
+}
+@media (max-width: 480px) {
+  /* Đang gõ thì ô tìm kiếm phủ cả hàng. Không ẩn cụm nút: phím Tab vẫn phải đi tới chúng. */
+  .dashboard-header:has(.mode-tabs) .global-search:focus-within {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    left: 62px;
+    z-index: 2;
   }
 }
 @media (prefers-reduced-motion: reduce) {
